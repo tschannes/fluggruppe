@@ -2,6 +2,7 @@ backend:
   name: github          # needed even for local testing; ignored when working locally
   repo: tschannes/fluggruppe
   branch: main
+  base_url: https://fluggruppe-login.workers.dev/
 
 media_folder: static/images/uploads
 public_folder: /images/uploads
