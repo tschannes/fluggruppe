@@ -188,7 +188,6 @@ input, textarea, select { font: inherit; }
   z-index: 100;
   transition: background var(--duration-slow) var(--ease-out),
               box-shadow var(--duration-slow) var(--ease-out);
-  mix-blend-mode:screen;
 }
 
 /* transparent on home hero, opaque after scroll */
@@ -197,7 +196,6 @@ input, textarea, select { font: inherit; }
 .page-inner .site-nav {
   background: var(--clr-sky-900);
   box-shadow: 0 2px 20px hsl(210 60% 10% / 0.4);
-  mix-blend-mode:normal;
 }
 
 .nav-inner {
@@ -866,7 +864,12 @@ input, textarea, select { font: inherit; }
   border: 0;
 }
 
-.nav-logo, .footer-logo{
+.nav-logo img, .footer-logo{
   filter: grayscale(1) invert(100%);
   mix-blend-mode: lighten;
 }
+.is-closed{
+  mix-blend-mode:screen;
+}
+
+
