@@ -4,7 +4,7 @@ backend:
   branch: main
   base_url: https://sveltia-cms-auth.tschannes.workers.dev
 
-media_folder: static/images/
+media_folder: images/
 public_folder: /images/
 
 locale: de
