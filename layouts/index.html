@@ -1,9 +1,10 @@
 {{ define "main" }}
 <!-- Hero Slideshow -->
+{{ $heroImages := .Params.heroImages | default .Site.Params.heroImages }}
 <section class="hero" id="hero" aria-label="Bildershow">
   <div class="hero-slides">
-    {{ range $i, $url := .Site.Params.heroImages }}
-      <div class="hero-slide{{ if eq $i 0 }} is-active{{ end }}" style="background-image: url('{{ $url | relURL }}')" role="img" aria-label="Paragliding Oberwallis"></div>
+    {{ range $i, $url := $heroImages }}
+      <div class="hero-slide{{ if eq $i 0 }} is-active{{ end }}" style="background-image: url('{{ partial "image-url.html" $url }}')" role="img" aria-label="Paragliding Oberwallis"></div>
     {{ end }}
   </div>
   <div class="hero-overlay"></div>
@@ -18,7 +19,7 @@
   </div>
   <!-- Slide indicators -->
   <div class="hero-indicators" aria-label="Folie auswählen">
-    {{ range $i, $url := .Site.Params.heroImages }}
+    {{ range $i, $url := $heroImages }}
       <button class="hero-indicator{{ if eq $i 0 }} is-active{{ end }}" data-slide="{{ $i }}" aria-label="Folie {{ add $i 1 }}"></button>
     {{ end }}
   </div>
