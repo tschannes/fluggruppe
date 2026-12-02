@@ -1,5 +1,2 @@
-{{- $src := .Destination -}}
-{{- if not (or (hasPrefix $src "http://") (hasPrefix $src "https://") (hasPrefix $src "data:")) -}}
-  {{- $src = $src | strings.TrimPrefix "/" | relURL -}}
-{{- end -}}
+{{- $src := partial "image-url.html" .Destination -}}
 <img src="{{ $src }}" alt="{{ .Text }}"{{ with .Title }} title="{{ . }}"{{ end }} loading="lazy" />

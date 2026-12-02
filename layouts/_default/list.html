@@ -23,7 +23,7 @@
           <article class="news-card">
             {{ if .Params.image }}
               <a href="{{ .RelPermalink }}" class="news-card-img-wrap">
-                <img src="{{ .Params.image }}" alt="{{ .Title }}" loading="lazy" />
+                <img src="{{ partial "image-url.html" .Params.image }}" alt="{{ .Title }}" loading="lazy" />
               </a>
             {{ end }}
             <div class="news-card-body">

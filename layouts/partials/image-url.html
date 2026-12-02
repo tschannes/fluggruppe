@@ -1,0 +1,6 @@
+{{- /* Resolves local/root-relative image paths against baseURL subpaths while leaving external/data URLs untouched. */ -}}
+{{- $src := . -}}
+{{- if not (or (hasPrefix $src "http://") (hasPrefix $src "https://") (hasPrefix $src "//") (hasPrefix $src "data:")) -}}
+  {{- $src = $src | strings.TrimPrefix "/" | relURL -}}
+{{- end -}}
+{{- return $src -}}

@@ -17,7 +17,7 @@
   <div class="container container-narrow">
     {{ if .Params.image }}
       <figure class="blog-post-cover">
-        <img src="{{ .Params.image }}" alt="{{ .Title }}" />
+        <img src="{{ partial "image-url.html" .Params.image }}" alt="{{ .Title }}" />
       </figure>
     {{ end }}
     <div class="prose">
