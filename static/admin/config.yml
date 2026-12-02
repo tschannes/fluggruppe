@@ -29,7 +29,7 @@ collections:
               widget: image
           - { name: body, label: Begrüssungstext, widget: markdown }
   - name: pages
-    label: Seiten
+    label: Allgemein
     folder: content
     create: true
     extension: md
@@ -39,40 +39,40 @@ collections:
       - { name: date, label: Datum, widget: datetime }
       - { name: draft, label: Entwurf, widget: boolean, default: false }
       - { name: body, label: Inhalt, widget: markdown }
-  - name: flugmekka
-    label: Flugmekka
-    folder: content/flugmekka
-    create: true
-    extension: md
-    format: yaml-frontmatter
-    nested:
-      depth: 3
-      summary: "{{title}}"
-    meta:
-      path:
-        widget: string
-        label: Pfad
-        index_file: _index   # use "index" for page bundles
-    fields:
-      - { name: title, label: Titel, widget: string }
-      - { name: body, label: Inhalt, widget: markdown }
-  - name: club
-    label: Club
-    folder: content/club
-    create: true
-    extension: md
-    format: yaml-frontmatter
-    nested:
-      depth: 3
-      summary: "{{title}}"
-    meta:
-      path:
-        widget: string
-        label: Pfad
-        index_file: _index   # use "index" for page bundles
-    fields:
-      - { name: title, label: Titel, widget: string }
-      - { name: body, label: Inhalt, widget: markdown }
+    - name: flugmekka
+      label: Flugmekka
+      folder: content/flugmekka
+      create: true
+      extension: md
+      format: yaml-frontmatter
+      nested:
+        depth: 3
+        summary: "{{title}}"
+      meta:
+        path:
+          widget: string
+          label: Pfad
+          index_file: _index   # use "index" for page bundles
+      fields:
+        - { name: title, label: Titel, widget: string }
+        - { name: body, label: Inhalt, widget: markdown }
+    - name: club
+      label: Club
+      folder: content/club
+      create: true
+      extension: md
+      format: yaml-frontmatter
+      nested:
+        depth: 3
+        summary: "{{title}}"
+      meta:
+        path:
+          widget: string
+          label: Pfad
+          index_file: _index   # use "index" for page bundles
+      fields:
+        - { name: title, label: Titel, widget: string }
+        - { name: body, label: Inhalt, widget: markdown }
   - name: news
     label: News
     label_singular: News-Beitrag
