@@ -2,9 +2,9 @@
 title: Fluggruppe Aletsch
 description: Herzlich willkommen auf der Homepage der Fluggruppe Aletsch.
 heroImages:
-  - /images/horu-hannes-1.png
   - /images/hero1.jpg
   - /images/hero4.jpg
+  - /images/horu-hannes-1.png
   - /images/hero6.jpg
 ---
 
