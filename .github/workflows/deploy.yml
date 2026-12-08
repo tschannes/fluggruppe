@@ -1,4 +1,4 @@
-name: Deploy to GitHub Pages
+name: Deploy to Infomaniak
 
 on:
   push:
@@ -7,15 +7,13 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
 
 concurrency:
-  group: "pages"
+  group: "infomaniak-deploy"
   cancel-in-progress: false
 
 jobs:
-  build:
+  deploy:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
@@ -28,20 +26,15 @@ jobs:
           extended: true
 
       - name: Build
-        run: hugo --minify --cleanDestinationDir --baseURL "https://tschannes.github.io/fluggruppe/"
+        run: hugo --minify --cleanDestinationDir
 
-      - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+      - name: Deploy to Infomaniak
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.6
         with:
-          path: ./public
-
-  deploy:
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
-    needs: build
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          server: ${{ secrets.INFOMANIAK_FTP_SERVER }}
+          username: ${{ secrets.INFOMANIAK_FTP_USERNAME }}
+          password: ${{ secrets.INFOMANIAK_FTP_PASSWORD }}
+          protocol: ftps
+          port: 21
+          local-dir: ./public/
+          server-dir: ${{ secrets.INFOMANIAK_FTP_SERVER_DIR }}

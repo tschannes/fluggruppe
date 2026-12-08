@@ -1,6 +1,6 @@
 # Fluggruppe Aletsch — Website
 
-Moderne, statische Website für die Fluggruppe Aletsch, gebaut mit [Hugo](https://gohugo.io/) und gehostet auf [GitHub Pages](https://pages.github.com/).
+Moderne, statische Website für die Fluggruppe Aletsch, gebaut mit [Hugo](https://gohugo.io/) und bei Infomaniak gehostet.
 
 ## Lokale Entwicklung
 
@@ -31,12 +31,19 @@ hugo --minify
 
 ## Deployment
 
-Jeder Push auf den `main`-Branch löst automatisch einen Build + Deploy via GitHub Actions aus.
+Jeder Push auf den `main`-Branch baut die Website mit Hugo und lädt das Ergebnis automatisch via FTPS zu Infomaniak hoch. Der Workflow liegt unter `.github/workflows/deploy.yml`.
 
-**Voraussetzungen für GitHub Pages:**
-1. Repository-Einstellungen → Pages → Source: **GitHub Actions**
-2. Formspree-Endpunkt in `hugo.toml` unter `[params].formspreeEndpoint` eintragen
-3. Custom Domain unter Settings → Pages → Custom Domain: `fluggruppe-aletsch.ch`
+**Einmalige Einrichtung in GitHub:**
+1. Im Repository unter **Settings → Secrets and variables → Actions** vier Repository-Secrets anlegen:
+   - `INFOMANIAK_FTP_SERVER`: FTP-Hostname aus dem Infomaniak Manager
+   - `INFOMANIAK_FTP_USERNAME`: Benutzername des FTP-Kontos
+   - `INFOMANIAK_FTP_PASSWORD`: Passwort des FTP-Kontos
+   - `INFOMANIAK_FTP_SERVER_DIR`: FTP-Pfad zum Webverzeichnis dieser Website, inklusive abschliessendem `/`
+2. Der FTP-Zugang muss FTPS auf Port 21 erlauben. Das Zielverzeichnis muss der Webroot der Website sein.
+3. Die Domain `fluggruppe-aletsch.ch` muss bei Infomaniak auf dieses Webhosting zeigen.
+4. Falls GitHub Pages bisher aktiv war, kann es unter **Settings → Pages** deaktiviert werden.
+
+Zugangsdaten nicht in den Quellcode oder in Chat-Nachrichten schreiben. Bei einem Fehler den GitHub-Action-Lauf unter **Actions** öffnen und die FTP-Einstellungen im Infomaniak Manager prüfen.
 
 ## Inhalte bearbeiten
 
