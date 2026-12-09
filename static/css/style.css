@@ -687,6 +687,31 @@ input, textarea, select { font: inherit; }
 .prose hr { border: none; border-top: 1px solid var(--clr-stone-200); margin-block: var(--space-10); }
 .prose img { border-radius: var(--radius-md); margin-block: var(--space-6); }
 .prose iframe { border-radius: var(--radius-md); margin-block: var(--space-6); }
+.luftraumkarte {
+  margin-block: var(--space-6);
+  border: 1px solid var(--clr-stone-200);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.luftraumkarte__layers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  border: 0;
+  margin: 0;
+  padding: var(--space-4);
+  background: var(--clr-stone-100);
+}
+.luftraumkarte__layers label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+}
+.luftraumkarte__map { height: min(70vh, 650px); min-height: 400px; }
+.luftraumkarte__status { padding: var(--space-3) var(--space-4); font-size: var(--text-sm); }
+.luftraumkarte__status:empty { display: none; }
+.luftraumkarte .maplibregl-popup-content { max-height: 250px; overflow-y: auto; }
 .prose blockquote {
   border-left: 3px solid var(--clr-accent-400);
   padding-left: var(--space-5);

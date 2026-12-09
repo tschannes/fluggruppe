@@ -3,6 +3,14 @@ title: "Luftraum"
 description: "Informationen zum Luftraum im Oberwallis, Sonderbestimmungen und der TMA Sion und deren Auswirkungen auf Gleitschirmpiloten im Oberwallis."
 ---
 
+## Luftraumkarte Oberwallis
+
+{{< luftraumkarte >}}
+
+Die Karte zeigt Lufträume und Wildschutzvereinbarungen des SHV sowie Schutzgebiete nach der **Aussenlandeverordnung (AuLaV)**. Die dargestellten Gebiete können unterschiedliche Einschränkungen und Ausnahmen haben. Massgebend sind die [AuLaV](https://www.fedlex.admin.ch/eli/cc/2014/286/de) und die jeweiligen offiziellen Luftfahrtpublikationen.
+
+Die Karte ist eine Übersicht und zeigt **keine aktuellen Aktivierungen oder NOTAM/DABS**. Für die Flugvorbereitung die [offizielle SHV-Karte](https://airspace.shv-fsvl.ch/map), die aktuellen [DABS](https://www.skybriefing.com/portal/de/dabs) und die verbindlichen Luftfahrtunterlagen konsultieren.
+
 ## Allgemein
 
 Im Wallis gelten vorab die beiden ICAO-Klassen G und E. Der unkontrollierte Luftraum G zieht sich wie ein Teppich über die Schweiz hinweg. Ausgenommen sind Kontrollzonen (CTR), welche bis an den Boden reichen und Nahkontrollbezirke (TMA) mit tiefen Untergrenzen. Für den kontrollierten Luftraum E benötigt man keine Freigabe zur  Benutzung. Die Lufträume G und E können somit von Hängegleitern unter Einhaltung der entsprechenden Sichtminima und Wolkenabständen problemlos beflogen werden.

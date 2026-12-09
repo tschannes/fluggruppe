@@ -1,0 +1,16 @@
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<div class="luftraumkarte">
+  <fieldset class="luftraumkarte__layers" disabled aria-label="Kartenebenen">
+    <label><input type="checkbox" data-map-layer="airspaces" checked> SHV-Lufträume</label>
+    <label><input type="checkbox" data-map-layer="wildlife" checked> SHV-Wildschutz</label>
+    <label><input type="checkbox" data-map-layer="wildruhezonen" checked> Wildruhezonen</label>
+    <label><input type="checkbox" data-map-layer="jagdbanngebiete" checked> Jagdbanngebiete (AuLaV)</label>
+    <label><input type="checkbox" data-map-layer="auen" checked> Auengebiete (AuLaV)</label>
+    <label><input type="checkbox" data-map-layer="uebrige" checked> Übrige Schutzgebiete (AuLaV)</label>
+  </fieldset>
+  <div id="luftraumkarte" class="luftraumkarte__map" role="region" aria-label="Luftraumkarte Oberwallis"></div>
+  <div id="luftraumkarte-status" class="luftraumkarte__status" role="status">Karte und SHV-Daten werden geladen …</div>
+  <noscript>Für die Karte ist JavaScript erforderlich. Die <a href="https://airspace.shv-fsvl.ch/map">SHV-Karte</a> ist separat verfügbar.</noscript>
+</div>
+<script defer src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script defer src="{{ "js/luftraumkarte.js" | relURL }}"></script>
