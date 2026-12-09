@@ -8,7 +8,7 @@ Die Fluggruppe Aletsch unterhält das Fluggebiet Aletsch. Du kannst uns unterst�
 
 ## Übersicht
 
-<iframe src="https://ewcom.ch/webcam/leaflet.html" style="border:none; width:100%; height:450px;" title="Karte der Start- und Landeplätze" loading="lazy"></iframe>
+<iframe src="https://airspace.shv-fsvl.ch/map" style="border:none; width:100%; height:650px;" title="Luftraumkarte SHV/FSVL" loading="lazy" allowfullscreen></iframe>
 
 ## Infotafeln (SHV)
 
